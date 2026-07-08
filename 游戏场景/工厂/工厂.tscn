@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://dip7l5y6ej75p"]
+
+[ext_resource type="Script" uid="uid://c71cugxgl612e" path="res://游戏场景/工厂/摄像头.gd" id="1_ns2dv"]
+
+[node name="根" type="Node2D" unique_id=883615801]
+
+[node name="UI层" type="CanvasLayer" parent="." unique_id=1958467002]
+
+[node name="Control" type="Control" parent="UI层" unique_id=654879145]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="游戏层" type="CanvasLayer" parent="." unique_id=718852316]
+
+[node name="摄像头" type="Camera2D" parent="游戏层" unique_id=148032093]
+script = ExtResource("1_ns2dv")
